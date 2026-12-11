@@ -684,3 +684,28 @@ footer {
   .pachet-features { grid-template-columns: 1fr; }
   .status-inner { flex-direction: column; align-items: flex-start; }
 }
+
+/* =====================================
+   SITEURI REALE LIVRATE - LAPTOP
+===================================== */
+.site-uri-section { background: var(--bg-light); }
+.laptop-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 36px 28px; }
+.laptop-card { grid-column: span 2; display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; color: inherit; transition: transform 0.25s ease; }
+.laptop-card:nth-child(4) { grid-column: 2 / span 2; }
+.laptop-card:nth-child(5) { grid-column: 4 / span 2; }
+.laptop-card:hover { transform: translateY(-4px); }
+.laptop { width: 100%; }
+.laptop-screen { background: #1f2937; border: 2px solid #374151; border-radius: 10px 10px 0 0; padding: 8px 8px 10px; }
+.laptop-screen img { display: block; width: 100%; aspect-ratio: 1145 / 844; object-fit: cover; object-position: top; border-radius: 2px; }
+.laptop-base { height: 12px; width: 112%; margin-left: -6%; background: linear-gradient(#d1d5db, #9ca3af); border-radius: 0 0 14px 14px; }
+.laptop-desk { width: 118%; height: 8px; background: #e7dfd0; border-radius: 0 0 6px 6px; margin-bottom: 14px; }
+.laptop-card strong { color: var(--navy); font-size: 1rem; }
+.laptop-card:hover strong { color: var(--gold); }
+.laptop-card span { color: var(--text-light); font-size: 0.85rem; margin-top: 4px; }
+@media (max-width: 900px) {
+  .laptop-grid { grid-template-columns: repeat(2, 1fr); }
+  .laptop-card, .laptop-card:nth-child(4), .laptop-card:nth-child(5) { grid-column: auto; }
+}
+@media (max-width: 560px) {
+  .laptop-grid { grid-template-columns: 1fr; }
+}
